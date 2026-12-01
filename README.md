@@ -25,7 +25,8 @@ Fiz a atividade em sala, no Canva, escolhendo adjetivos de uma lista.
 - **Ponto cego (3):** Persistente, Cooperativo e Decidido. Não escolhi esses adjetivos na lista,
   mas eles aparecem na minha [capa do álbum](https://github.com/davifsousa2009-droid/capa-do-album)
   (faixas Respawn, Modo Cooperativo e Escolha Rápida). Ainda vou confirmar com a equipe.
-- **Desconhecida:** por definição, ninguém sabe ainda.
+- **Desconhecida (37):** seguindo o método da Janela de Johari, os adjetivos da lista que ninguém
+  marcou: Ansioso, Atencioso, Ativo, Autêntico, Calmo, Cauteloso, Competente, Comprometido, Criativo, Curioso, Dedicado, Determinado, Dinâmico, Disciplinado, Eficiente, Empático, Flexível, Generoso, Idealista, Inteligente, Observador, Organizado, Otimista, Paciente, Prático, Proativo, Reflexivo, Reservado, Responsável, Sensível, Simpático, Sincero, Solidário, Sonhador, Trabalhador, Tranquilo, Voluntário.
 
 ## A página
 

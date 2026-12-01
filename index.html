@@ -76,11 +76,12 @@ h1 .verde{color:var(--green);text-shadow:0 0 24px rgba(74,222,128,.35)}
 .quad.aberta .q-nome{color:var(--green)}
 .q-num{font-family:var(--mono);font-size:.72rem;color:var(--muted)}
 .q-desc{font-size:.8rem;color:var(--muted);margin-bottom:14px}
-.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:14px}
 .chip{font-size:.82rem;padding:5px 10px;border:1px solid var(--line);border-radius:999px;background:var(--bg3);
   opacity:0;transform:translateY(6px) scale(.96);transition:opacity .4s,transform .4s var(--ease),border-color .2s,color .2s}
 .chip.in{opacity:1;transform:none}
 .quad.aberta .chip{border-color:rgba(74,222,128,.35)}
+.chips.desc .chip{font-size:.74rem;padding:3px 8px;color:var(--muted);border-style:dashed}
 .chip:hover{border-color:var(--green);color:var(--green)}
 .vazio{margin-top:auto;font-family:var(--mono);font-size:.78rem;color:var(--muted);line-height:1.6;border:1px dashed var(--line);border-radius:10px;padding:12px}
 .vazio b{color:var(--accent);font-weight:500}
@@ -93,7 +94,7 @@ h1 .verde{color:var(--green);text-shadow:0 0 24px rgba(74,222,128,.35)}
 .painel p{color:var(--accent);line-height:1.65;font-size:.94rem}
 
 /* ---------- leitura ---------- */
-.leitura{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.leitura{margin-top:40px;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
 .leitura div{background:rgba(21,26,29,.9);border:1px solid var(--line);border-radius:14px;padding:18px}
 .leitura h2{font-family:var(--pixel);font-weight:400;font-size:.8rem;color:var(--green);letter-spacing:.06em;margin-bottom:10px}
 .leitura p{font-size:.9rem;color:var(--accent);line-height:1.65}
@@ -155,6 +156,7 @@ html.cur,html.cur *{cursor:none!important}
       <div><b id="nAberta">0</b> na área aberta</div>
       <div><b id="nOculta">0</b> na área oculta</div>
       <div><b id="nCega">0</b> no ponto cego</div>
+      <div><b id="nDesc">0</b> na área desconhecida</div>
     </div>
   </section>
 
@@ -184,9 +186,10 @@ html.cur,html.cur *{cursor:none!important}
         <span class="vazio">Qualidades que aparecem nos meus trabalhos, mas que eu <b>não escolhi</b> na lista. Ainda vou confirmar com a equipe.</span>
       </button>
       <button class="quad" data-q="desconhecida" type="button">
-        <span class="q-topo"><span class="q-nome">Desconhecida</span></span>
+        <span class="q-topo"><span class="q-nome">Desconhecida</span><span class="q-num" id="cDesc"></span></span>
         <span class="q-desc">Desconhecido por mim e pelos outros</span>
-        <span class="vazio">Por definição, ninguém sabe ainda o que está aqui. São qualidades que podem aparecer em situações novas.</span>
+        <span class="chips desc" id="chipsDesc"></span>
+        <span class="vazio">Os adjetivos da lista que <b>ninguém marcou</b>. Podem aparecer em situações novas.</span>
       </button>
     </div>
 
@@ -209,6 +212,10 @@ html.cur,html.cur *{cursor:none!important}
       <h2>PONTO CEGO</h2>
       <p>Persistente, cooperativo e decidido aparecem na minha capa do álbum, mas eu não os escolhi na lista. Talvez sejam coisas que eu faço sem perceber. O próximo passo é confirmar com a equipe.</p>
     </div>
+    <div>
+      <h2>ÁREA DESCONHECIDA</h2>
+      <p>Ficaram aqui os adjetivos da lista que ninguém marcou, como criativo, organizado e proativo. Não quer dizer que eu não seja assim: só que isso ainda não apareceu. O estágio e os próximos projetos podem mostrar.</p>
+    </div>
   </section>
 </main>
 
@@ -227,13 +234,15 @@ html.cur,html.cur *{cursor:none!important}
   const OCULTA = ['Analítico'];
   /* nao escolhi estes na lista, mas eles aparecem na minha capa do album (Respawn, Modo Cooperativo, Escolha Rapida) */
   const CEGA = ['Persistente', 'Cooperativo', 'Decidido'];
+  /* metodo da Janela de Johari: os adjetivos da lista que ninguem marcou vao para a area desconhecida */
+  const DESCONHECIDA = ['Ansioso', 'Atencioso', 'Ativo', 'Autêntico', 'Calmo', 'Cauteloso', 'Competente', 'Comprometido', 'Criativo', 'Curioso', 'Dedicado', 'Determinado', 'Dinâmico', 'Disciplinado', 'Eficiente', 'Empático', 'Flexível', 'Generoso', 'Idealista', 'Inteligente', 'Observador', 'Organizado', 'Otimista', 'Paciente', 'Prático', 'Proativo', 'Reflexivo', 'Reservado', 'Responsável', 'Sensível', 'Simpático', 'Sincero', 'Solidário', 'Sonhador', 'Trabalhador', 'Tranquilo', 'Voluntário'];
 
   /* ---------- o que cada quadrante significa ---------- */
   const EXPLICA = {
     aberta: ['ÁREA ABERTA · ' + ABERTA.length + ' QUALIDADES', 'O que eu sei sobre mim e os outros também veem. Aqui estão qualidades como justo, honesto, comunicativo e respeitoso: coisas que eu mostro no convívio e que as pessoas reconhecem.'],
     oculta: ['ÁREA OCULTA · ' + OCULTA.length + ' QUALIDADE', 'O que eu sei sobre mim, mas os outros não veem. Coloquei "analítico" aqui: é uma qualidade que eu reconheço em mim, mas que nem sempre aparece no grupo.'],
     cega: ['PONTO CEGO · ' + CEGA.length + ' QUALIDADES', 'O que os outros veem em mim e eu não percebo. Persistente, cooperativo e decidido aparecem na minha capa do álbum, nas faixas Respawn, Modo Cooperativo e Escolha Rápida, mas eu não escolhi nenhum deles na lista de adjetivos. Ainda vou confirmar com a equipe.'],
-    desconhecida: ['ÁREA DESCONHECIDA', 'O que nem eu nem os outros sabemos ainda. Pode aparecer em situações novas, como um estágio, um desafio diferente ou uma área nova de estudo.'],
+    desconhecida: ['ÁREA DESCONHECIDA · ' + DESCONHECIDA.length + ' QUALIDADES', 'O que nem eu nem os outros sabemos ainda. Seguindo o método da Janela de Johari, aqui ficam os adjetivos da lista que ninguém marcou. Eles podem aparecer em situações novas, como um estágio, um desafio diferente ou uma área nova de estudo.'],
   };
 
   function chips(alvo, lista, atraso) {
@@ -248,6 +257,8 @@ html.cur,html.cur *{cursor:none!important}
   chips($('chipsOculta'), OCULTA, 400 + ABERTA.length * 70);
   chips($('chipsCega'), CEGA, 400 + (ABERTA.length + OCULTA.length) * 70);
   $('cCega').textContent = CEGA.length;
+  chips($('chipsDesc'), DESCONHECIDA, 400 + (ABERTA.length + OCULTA.length + CEGA.length) * 70);
+  $('cDesc').textContent = DESCONHECIDA.length;
   $('cAberta').textContent = ABERTA.length;
   $('cOculta').textContent = OCULTA.length;
 
@@ -260,6 +271,7 @@ html.cur,html.cur *{cursor:none!important}
   contar($('nAberta'), ABERTA.length);
   contar($('nOculta'), OCULTA.length);
   contar($('nCega'), CEGA.length);
+  contar($('nDesc'), DESCONHECIDA.length);
 
   /* ---------- clique no quadrante: destaca e explica ---------- */
   const janela = $('janela');
