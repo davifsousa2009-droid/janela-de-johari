@@ -183,7 +183,7 @@ html.cur,html.cur *{cursor:none!important}
         <span class="q-topo"><span class="q-nome">Ponto cego</span><span class="q-num" id="cCega"></span></span>
         <span class="q-desc">Conhecido pelos outros, mas não por mim</span>
         <span class="chips" id="chipsCega"></span>
-        <span class="vazio">Qualidades que aparecem nos meus trabalhos, mas que eu <b>não escolhi</b> na lista. Ainda vou confirmar com a equipe.</span>
+        <span class="vazio">O que os outros reconhecem em mim e eu <b>não escolhi</b> na lista.</span>
       </button>
       <button class="quad" data-q="desconhecida" type="button">
         <span class="q-topo"><span class="q-nome">Desconhecida</span><span class="q-num" id="cDesc"></span></span>
@@ -206,15 +206,15 @@ html.cur,html.cur *{cursor:none!important}
     </div>
     <div>
       <h2>ÁREA OCULTA</h2>
-      <p>Coloquei "analítico" aqui: é algo que eu sei sobre mim, mas que não costumo mostrar no grupo.</p>
+      <p>Analítico, curioso, reflexivo e sonhador: sou assim, mas mostro pouco no grupo. A curiosidade aparece nos meus estudos de cibersegurança, e o lado sonhador, nos meus planos.</p>
     </div>
     <div>
       <h2>PONTO CEGO</h2>
-      <p>Persistente, cooperativo e decidido aparecem na minha capa do álbum, mas eu não os escolhi na lista. Talvez sejam coisas que eu faço sem perceber. O próximo passo é confirmar com a equipe.</p>
+      <p>As pessoas me reconhecem como autêntico, e eu não tinha marcado isso. Persistente, cooperativo, decidido e responsável também aparecem no que eu faço, na capa do álbum e no Mundo SENAI, sem eu ter percebido.</p>
     </div>
     <div>
       <h2>ÁREA DESCONHECIDA</h2>
-      <p>Ficaram aqui os adjetivos da lista que ninguém marcou, como criativo, organizado e proativo. Não quer dizer que eu não seja assim: só que isso ainda não apareceu. O estágio e os próximos projetos podem mostrar.</p>
+      <p>Ficaram aqui os adjetivos da lista que ainda não apareceram, como criativo, organizado e proativo. Não quer dizer que eu não seja assim: só que isso ainda não apareceu. O estágio e os próximos projetos podem mostrar.</p>
     </div>
   </section>
 </main>
@@ -231,17 +231,17 @@ html.cur,html.cur *{cursor:none!important}
   /* ---------- os adjetivos, como estao na minha janela do Canva ---------- */
   const ABERTA = ['Visionário', 'Justo', 'Tolerante', 'Amigável', 'Confiante', 'Sociável',
                   'Educado', 'Honesto', 'Comunicativo', 'Respeitoso', 'Adaptável', 'Verdadeiro'];
-  const OCULTA = ['Analítico'];
-  /* nao escolhi estes na lista, mas eles aparecem na minha capa do album (Respawn, Modo Cooperativo, Escolha Rapida) */
-  const CEGA = ['Persistente', 'Cooperativo', 'Decidido'];
+  const OCULTA = ['Analítico', 'Curioso', 'Reflexivo', 'Sonhador'];
+  /* ponto cego: o que os outros reconhecem em mim (autentico) e o que aparece nos meus trabalhos sem eu ter escolhido na lista */
+  const CEGA = ['Autêntico', 'Persistente', 'Cooperativo', 'Decidido', 'Responsável'];
   /* metodo da Janela de Johari: os adjetivos da lista que ninguem marcou vao para a area desconhecida */
-  const DESCONHECIDA = ['Ansioso', 'Atencioso', 'Ativo', 'Autêntico', 'Calmo', 'Cauteloso', 'Competente', 'Comprometido', 'Criativo', 'Curioso', 'Dedicado', 'Determinado', 'Dinâmico', 'Disciplinado', 'Eficiente', 'Empático', 'Flexível', 'Generoso', 'Idealista', 'Inteligente', 'Observador', 'Organizado', 'Otimista', 'Paciente', 'Prático', 'Proativo', 'Reflexivo', 'Reservado', 'Responsável', 'Sensível', 'Simpático', 'Sincero', 'Solidário', 'Sonhador', 'Trabalhador', 'Tranquilo', 'Voluntário'];
+  const DESCONHECIDA = ['Ansioso', 'Atencioso', 'Ativo', 'Calmo', 'Cauteloso', 'Competente', 'Comprometido', 'Criativo', 'Dedicado', 'Determinado', 'Dinâmico', 'Disciplinado', 'Eficiente', 'Empático', 'Flexível', 'Generoso', 'Idealista', 'Inteligente', 'Observador', 'Organizado', 'Otimista', 'Paciente', 'Prático', 'Proativo', 'Reservado', 'Sensível', 'Simpático', 'Sincero', 'Solidário', 'Trabalhador', 'Tranquilo', 'Voluntário'];
 
   /* ---------- o que cada quadrante significa ---------- */
   const EXPLICA = {
     aberta: ['ÁREA ABERTA · ' + ABERTA.length + ' QUALIDADES', 'O que eu sei sobre mim e os outros também veem. Aqui estão qualidades como justo, honesto, comunicativo e respeitoso: coisas que eu mostro no convívio e que as pessoas reconhecem.'],
-    oculta: ['ÁREA OCULTA · ' + OCULTA.length + ' QUALIDADE', 'O que eu sei sobre mim, mas os outros não veem. Coloquei "analítico" aqui: é uma qualidade que eu reconheço em mim, mas que nem sempre aparece no grupo.'],
-    cega: ['PONTO CEGO · ' + CEGA.length + ' QUALIDADES', 'O que os outros veem em mim e eu não percebo. Persistente, cooperativo e decidido aparecem na minha capa do álbum, nas faixas Respawn, Modo Cooperativo e Escolha Rápida, mas eu não escolhi nenhum deles na lista de adjetivos. Ainda vou confirmar com a equipe.'],
+    oculta: ['ÁREA OCULTA · ' + OCULTA.length + ' QUALIDADES', 'O que eu sei sobre mim, mas os outros não veem. Sou analítico e curioso: estou estudando cibersegurança. Também sou reflexivo e sonhador: penso muito no que quero ser, mas isso quase não aparece no grupo.'],
+    cega: ['PONTO CEGO · ' + CEGA.length + ' QUALIDADES', 'O que os outros veem em mim e eu não percebo. As pessoas me reconhecem como autêntico, e eu não tinha escolhido isso na lista. Persistente, cooperativo e decidido aparecem na minha capa do álbum, e responsável apareceu no Mundo SENAI, quando cuidei da demonstração do banco de dados.'],
     desconhecida: ['ÁREA DESCONHECIDA · ' + DESCONHECIDA.length + ' QUALIDADES', 'O que nem eu nem os outros sabemos ainda. Seguindo o método da Janela de Johari, aqui ficam os adjetivos da lista que ninguém marcou. Eles podem aparecer em situações novas, como um estágio, um desafio diferente ou uma área nova de estudo.'],
   };
 

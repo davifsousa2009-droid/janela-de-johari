@@ -21,12 +21,12 @@ Fiz a atividade em sala, no Canva, escolhendo adjetivos de uma lista.
 
 - **Aberta (12):** Visionário, Justo, Tolerante, Amigável, Confiante, Sociável, Educado, Honesto,
   Comunicativo, Respeitoso, Adaptável e Verdadeiro.
-- **Oculta (1):** Analítico.
-- **Ponto cego (3):** Persistente, Cooperativo e Decidido. Não escolhi esses adjetivos na lista,
-  mas eles aparecem na minha [capa do álbum](https://github.com/davifsousa2009-droid/capa-do-album)
-  (faixas Respawn, Modo Cooperativo e Escolha Rápida). Ainda vou confirmar com a equipe.
-- **Desconhecida (37):** seguindo o método da Janela de Johari, os adjetivos da lista que ninguém
-  marcou: Ansioso, Atencioso, Ativo, Autêntico, Calmo, Cauteloso, Competente, Comprometido, Criativo, Curioso, Dedicado, Determinado, Dinâmico, Disciplinado, Eficiente, Empático, Flexível, Generoso, Idealista, Inteligente, Observador, Organizado, Otimista, Paciente, Prático, Proativo, Reflexivo, Reservado, Responsável, Sensível, Simpático, Sincero, Solidário, Sonhador, Trabalhador, Tranquilo, Voluntário.
+- **Oculta (4):** Analítico, Curioso, Reflexivo e Sonhador.
+- **Ponto cego (5):** Autêntico, Persistente, Cooperativo, Decidido e Responsável. Sou reconhecido como
+  autêntico, e eu não tinha escolhido isso na lista. Os outros aparecem na minha
+  [capa do álbum](https://github.com/davifsousa2009-droid/capa-do-album) e no Mundo SENAI.
+- **Desconhecida (32):** seguindo o método da Janela de Johari, os adjetivos da lista que ainda
+  não apareceram: Ansioso, Atencioso, Ativo, Calmo, Cauteloso, Competente, Comprometido, Criativo, Dedicado, Determinado, Dinâmico, Disciplinado, Eficiente, Empático, Flexível, Generoso, Idealista, Inteligente, Observador, Organizado, Otimista, Paciente, Prático, Proativo, Reservado, Sensível, Simpático, Sincero, Solidário, Trabalhador, Tranquilo, Voluntário.
 
 ## A página
 
