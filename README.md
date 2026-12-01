@@ -27,13 +27,12 @@ Fiz a atividade em sala, no Canva, escolhendo adjetivos de uma lista.
 
 ## A página
 
-Um único `index.html`, com HTML, CSS e JavaScript, sem bibliotecas, num clima de noite neon dos
-anos 80: céu roxo, sol listrado, palmeiras em silhueta, chão quadriculado e uma cor neon para cada
-quadrante.
+Um único `index.html`, com HTML, CSS e JavaScript, sem bibliotecas, no mesmo estilo de jogo e
+terminal do meu portfólio:
 
-- uma barra colorida mostra quantas qualidades há em cada quadrante;
-- a busca **"Onde fica?"**: digite uma qualidade e a janela mostra em que quadrante ela está;
-- os adjetivos aparecem um a um em cada quadrante;
+- ao abrir, as qualidades nascem embaralhadas no centro da janela e voam cada uma para o seu quadrante;
+- uma barra mostra o tamanho de cada quadrante de relance;
+- a busca **"Onde fica?"**: digite uma qualidade e a janela destaca em que quadrante ela está;
 - clicar em um quadrante destaca ele e explica o que significa;
 - cursor personalizado em forma de mira, que trava no quadrante;
 - funciona no celular e respeita a opção "reduzir movimento".
