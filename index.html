@@ -183,7 +183,7 @@ html.cur,html.cur *{cursor:none!important}
         <span class="q-topo"><span class="q-nome">Ponto cego</span><span class="q-num" id="cCega"></span></span>
         <span class="q-desc">Conhecido pelos outros, mas não por mim</span>
         <span class="chips" id="chipsCega"></span>
-        <span class="vazio">O que os outros reconhecem em mim e eu <b>não escolhi</b> na lista.</span>
+        <span class="vazio">O que os outros reconhecem em mim e eu <b>não tinha percebido</b>.</span>
       </button>
       <button class="quad" data-q="desconhecida" type="button">
         <span class="q-topo"><span class="q-nome">Desconhecida</span><span class="q-num" id="cDesc"></span></span>
@@ -202,19 +202,19 @@ html.cur,html.cur *{cursor:none!important}
   <section class="leitura" aria-label="O que a janela mostra">
     <div>
       <h2>ÁREA ABERTA</h2>
-      <p>É a maior da minha janela. A maior parte das qualidades que escolhi eu mostro no dia a dia, e os outros também reconhecem. São os meus pontos fortes mais confiáveis.</p>
+      <p>É a maior da minha janela, com 19 qualidades. Mostro no dia a dia, e os outros também reconhecem: são os meus pontos fortes mais confiáveis.</p>
     </div>
     <div>
       <h2>ÁREA OCULTA</h2>
-      <p>Analítico, curioso, reflexivo e sonhador: sou assim, mas mostro pouco no grupo. A curiosidade aparece nos meus estudos de cibersegurança, e o lado sonhador, nos meus planos.</p>
+      <p>Analítico, observador, organizado, responsável e calmo, entre outros: sou assim, mas mostro pouco no grupo. Posso deixar essas qualidades mais visíveis no trabalho em equipe.</p>
     </div>
     <div>
       <h2>PONTO CEGO</h2>
-      <p>As pessoas me reconhecem como autêntico, e eu não tinha marcado isso. Persistente, cooperativo, decidido e responsável também aparecem no que eu faço, na capa do álbum e no Mundo SENAI, sem eu ter percebido.</p>
+      <p>Idealista, empático, comprometido, atencioso e ativo: os outros veem isso em mim, e eu não tinha percebido.</p>
     </div>
     <div>
       <h2>ÁREA DESCONHECIDA</h2>
-      <p>Ficaram aqui os adjetivos da lista que ainda não apareceram, como criativo, organizado e proativo. Não quer dizer que eu não seja assim: só que isso ainda não apareceu. O estágio e os próximos projetos podem mostrar.</p>
+      <p>Ficaram aqui os adjetivos da lista que ainda não apareceram, como proativo, paciente e curioso. Não quer dizer que eu não seja assim: só que isso ainda não apareceu. O estágio e os próximos projetos podem mostrar.</p>
     </div>
   </section>
 </main>
@@ -228,20 +228,19 @@ html.cur,html.cur *{cursor:none!important}
   const fino = matchMedia('(hover: hover) and (pointer: fine)').matches;
   const $ = id => document.getElementById(id);
 
-  /* ---------- os adjetivos, como estao na minha janela do Canva ---------- */
-  const ABERTA = ['Visionário', 'Justo', 'Tolerante', 'Amigável', 'Confiante', 'Sociável',
-                  'Educado', 'Honesto', 'Comunicativo', 'Respeitoso', 'Adaptável', 'Verdadeiro'];
-  const OCULTA = ['Analítico', 'Curioso', 'Reflexivo', 'Sonhador'];
-  /* ponto cego: o que os outros reconhecem em mim (autentico) e o que aparece nos meus trabalhos sem eu ter escolhido na lista */
-  const CEGA = ['Autêntico', 'Persistente', 'Cooperativo', 'Decidido', 'Responsável'];
+  /* ---------- os adjetivos de cada quadrante, como eu distribui ---------- */
+  const ABERTA = ['Visionário', 'Justo', 'Tolerante', 'Amigável', 'Confiante', 'Sociável', 'Educado', 'Honesto', 'Comunicativo', 'Respeitoso', 'Adaptável', 'Verdadeiro', 'Autêntico', 'Cooperativo', 'Decidido', 'Eficiente', 'Generoso', 'Flexível', 'Criativo'];
+  const OCULTA = ['Analítico', 'Inteligente', 'Observador', 'Calmo', 'Competente', 'Prático', 'Organizado', 'Tranquilo', 'Responsável'];
+  /* ponto cego: o que os outros veem em mim e eu nao tinha percebido */
+  const CEGA = ['Idealista', 'Empático', 'Comprometido', 'Atencioso', 'Ativo'];
   /* metodo da Janela de Johari: os adjetivos da lista que ninguem marcou vao para a area desconhecida */
-  const DESCONHECIDA = ['Ansioso', 'Atencioso', 'Ativo', 'Calmo', 'Cauteloso', 'Competente', 'Comprometido', 'Criativo', 'Dedicado', 'Determinado', 'Dinâmico', 'Disciplinado', 'Eficiente', 'Empático', 'Flexível', 'Generoso', 'Idealista', 'Inteligente', 'Observador', 'Organizado', 'Otimista', 'Paciente', 'Prático', 'Proativo', 'Reservado', 'Sensível', 'Simpático', 'Sincero', 'Solidário', 'Trabalhador', 'Tranquilo', 'Voluntário'];
+  const DESCONHECIDA = ['Ansioso', 'Cauteloso', 'Curioso', 'Dedicado', 'Determinado', 'Dinâmico', 'Disciplinado', 'Otimista', 'Paciente', 'Persistente', 'Proativo', 'Reflexivo', 'Reservado', 'Sensível', 'Simpático', 'Sincero', 'Solidário', 'Sonhador', 'Trabalhador', 'Voluntário'];
 
   /* ---------- o que cada quadrante significa ---------- */
   const EXPLICA = {
-    aberta: ['ÁREA ABERTA · ' + ABERTA.length + ' QUALIDADES', 'O que eu sei sobre mim e os outros também veem. Aqui estão qualidades como justo, honesto, comunicativo e respeitoso: coisas que eu mostro no convívio e que as pessoas reconhecem.'],
-    oculta: ['ÁREA OCULTA · ' + OCULTA.length + ' QUALIDADES', 'O que eu sei sobre mim, mas os outros não veem. Sou analítico e curioso: estou estudando cibersegurança. Também sou reflexivo e sonhador: penso muito no que quero ser, mas isso quase não aparece no grupo.'],
-    cega: ['PONTO CEGO · ' + CEGA.length + ' QUALIDADES', 'O que os outros veem em mim e eu não percebo. As pessoas me reconhecem como autêntico, e eu não tinha escolhido isso na lista. Persistente, cooperativo e decidido aparecem na minha capa do álbum, e responsável apareceu no Mundo SENAI, quando cuidei da demonstração do banco de dados.'],
+    aberta: ['ÁREA ABERTA · ' + ABERTA.length + ' QUALIDADES', 'O que eu sei sobre mim e os outros também veem. É a maior área da minha janela: qualidades como justo, honesto, comunicativo, autêntico e cooperativo, que eu mostro no convívio e as pessoas reconhecem.'],
+    oculta: ['ÁREA OCULTA · ' + OCULTA.length + ' QUALIDADES', 'O que eu sei sobre mim, mas os outros não veem. Sou observador, organizado e responsável, por exemplo, mas isso nem sempre aparece no grupo.'],
+    cega: ['PONTO CEGO · ' + CEGA.length + ' QUALIDADES', 'O que os outros veem em mim e eu não percebia: idealista, empático, comprometido, atencioso e ativo.'],
     desconhecida: ['ÁREA DESCONHECIDA · ' + DESCONHECIDA.length + ' QUALIDADES', 'O que nem eu nem os outros sabemos ainda. Seguindo o método da Janela de Johari, aqui ficam os adjetivos da lista que ninguém marcou. Eles podem aparecer em situações novas, como um estágio, um desafio diferente ou uma área nova de estudo.'],
   };
 

@@ -19,14 +19,11 @@ Fiz a atividade em sala, no Canva, escolhendo adjetivos de uma lista.
 
 ## A minha janela
 
-- **Aberta (12):** Visionário, Justo, Tolerante, Amigável, Confiante, Sociável, Educado, Honesto,
-  Comunicativo, Respeitoso, Adaptável e Verdadeiro.
-- **Oculta (4):** Analítico, Curioso, Reflexivo e Sonhador.
-- **Ponto cego (5):** Autêntico, Persistente, Cooperativo, Decidido e Responsável. Sou reconhecido como
-  autêntico, e eu não tinha escolhido isso na lista. Os outros aparecem na minha
-  [capa do álbum](https://github.com/davifsousa2009-droid/capa-do-album) e no Mundo SENAI.
-- **Desconhecida (32):** seguindo o método da Janela de Johari, os adjetivos da lista que ainda
-  não apareceram: Ansioso, Atencioso, Ativo, Calmo, Cauteloso, Competente, Comprometido, Criativo, Dedicado, Determinado, Dinâmico, Disciplinado, Eficiente, Empático, Flexível, Generoso, Idealista, Inteligente, Observador, Organizado, Otimista, Paciente, Prático, Proativo, Reservado, Sensível, Simpático, Sincero, Solidário, Trabalhador, Tranquilo, Voluntário.
+- **Aberta (19):** Visionário, Justo, Tolerante, Amigável, Confiante, Sociável, Educado, Honesto, Comunicativo, Respeitoso, Adaptável, Verdadeiro, Autêntico, Cooperativo, Decidido, Eficiente, Generoso, Flexível e Criativo.
+- **Oculta (9):** Analítico, Inteligente, Observador, Calmo, Competente, Prático, Organizado, Tranquilo e Responsável.
+- **Ponto cego (5):** Idealista, Empático, Comprometido, Atencioso e Ativo.
+- **Desconhecida (20):** seguindo o método da Janela de Johari, os adjetivos da lista que ainda
+  não apareceram: Ansioso, Cauteloso, Curioso, Dedicado, Determinado, Dinâmico, Disciplinado, Otimista, Paciente, Persistente, Proativo, Reflexivo, Reservado, Sensível, Simpático, Sincero, Solidário, Sonhador, Trabalhador e Voluntário.
 
 ## A página
 
