@@ -27,8 +27,9 @@ Fiz a atividade em sala, no Canva, escolhendo adjetivos de uma lista.
 
 ## A página
 
-Um único `index.html`, com HTML, CSS e JavaScript, sem bibliotecas, no visual de um jogo retrô:
-fundo creme e uma cor para cada quadrante.
+Um único `index.html`, com HTML, CSS e JavaScript, sem bibliotecas, num clima de noite neon dos
+anos 80: céu roxo, sol listrado, palmeiras em silhueta, chão quadriculado e uma cor neon para cada
+quadrante.
 
 - uma barra colorida mostra quantas qualidades há em cada quadrante;
 - a busca **"Onde fica?"**: digite uma qualidade e a janela mostra em que quadrante ela está;
